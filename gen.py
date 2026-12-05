@@ -39,7 +39,7 @@ def leaf(cx,cy,sz,ang,col):
 # dark header, masthead top-right with aspen leaves
 d.rectangle([0,0,W,112],fill=DARK)
 for i,(x,y,s,a) in enumerate([(936,42,30,-.5),(972,34,36,.1),(1002,52,26,.6),(902,58,22,-.9)]): leaf(x,y,s,a,ASPEN if i%2 else ASPEN2)
-txt(18,14,'FRIDAY',B(34),(255,255,255)); txt(18,52,'4 DECEMBER 2026',B(30),ASPEN2)
+txt(18,14,'THURSDAY',B(34),(255,255,255)); txt(18,52,'4 DECEMBER 2026',B(30),ASPEN2)
 txt(18,88,'41 verified stories  ·  13 lead cards  ·  sources on every item',R(12),(205,225,215))
 txt(884,16,'ASPEN DAILY',S(34),(255,255,255),anchor='ra')
 txt(884,56,'WORLD FRONT PAGE',B(15),ASPEN2,anchor='ra')
